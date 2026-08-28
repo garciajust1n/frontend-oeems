@@ -1,0 +1,21 @@
+<div class="modal fade" id="signupModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content grc-hero-gradient border-0 rounded-4 p-2">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body px-4 pb-4">
+        <h2 class="text-center fw-bold mb-4">CREATE YOUR ACCOUNT</h2>
+        <form id="signupForm" novalidate>
+          <div class="mb-3">
+            <label for="signupEmail" class="form-label fw-semibold">Email Address:</label>
+            <input type="email" class="form-control" id="signupEmail" placeholder="e.g juandelacruz@gmail.com" required>
+          </div>
+          <p class="text-danger-emphasis small mb-3" id="signupError" style="color:#ffb3b3 !important; display:none;"></p>
+          <button type="submit" class="btn btn-light fw-bold w-100 mb-3" id="signupSubmitBtn">Send Verification Code</button>
+          <p class="text-center small mb-0">Already have an account? <a href="#" id="showLoginFromSignupLink" class="link-light fw-bold">Log in</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

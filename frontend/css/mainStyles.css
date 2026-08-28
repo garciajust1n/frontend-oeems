@@ -1,0 +1,100 @@
+/* ===== Design Tokens ===== */
+:root {
+  --grc-red-primary:   #AB0A0A;
+  --grc-red-dark:      #7D0109;
+  --grc-maroon-deep:   #400505;
+  --grc-black:         #0D0D0D;
+  --grc-success:       #00BF63;
+  --grc-danger-bright: #FF3131;
+  --grc-warning:       #FFC107;
+  --grc-orange-chart:  #FF914D;
+  --grc-white:         #FFFFFF;
+  --grc-gray-light:    #F1F1F1;
+  --grc-gray-border:   #D9D9D9;
+  --grc-font-base: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ===== Reset / base ===== */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  font-family: var(--grc-font-base);
+  color: var(--grc-black);
+  background-color: var(--grc-white);
+  margin: 0;
+}
+h1, h2, h3, h4, h5, h6 { font-weight: 700; }
+
+/* ===== Shared utility classes ===== */
+.grc-text-red { color: var(--grc-red-primary); }
+.grc-bg-red { background-color: var(--grc-red-primary); }
+.grc-bg-black { background-color: var(--grc-black); }
+.grc-bg-light { background-color: var(--grc-gray-light); }
+
+.grc-btn-primary {
+  background-color: var(--grc-red-primary);
+  border: none;
+  color: var(--grc-white);
+  font-weight: 700;
+  border-radius: 0.375rem;
+  padding: 0.5rem 1.5rem;
+  transition: background-color 0.15s ease-in-out;
+}
+.grc-btn-primary:hover,
+.grc-btn-primary:focus {
+  background-color: var(--grc-red-dark);
+  color: var(--grc-white);
+}
+.grc-btn-secondary {
+  background-color: var(--grc-black);
+  border: 1px solid var(--grc-gray-border);
+  color: var(--grc-white);
+  font-weight: 700;
+  border-radius: 0.375rem;
+  padding: 0.5rem 1.5rem;
+}
+.grc-btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--grc-red-primary);
+  color: var(--grc-red-primary);
+  font-weight: 700;
+  border-radius: 0.375rem;
+  padding: 0.5rem 1.5rem;
+}
+
+.grc-card {
+  background-color: var(--grc-white);
+  border: 1px solid var(--grc-gray-border);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+}
+
+.grc-section-heading {
+  color: var(--grc-red-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 2px solid var(--grc-gray-border);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Hero gradient used on the public homepage + auth modals background */
+.grc-hero-gradient {
+  background:
+    radial-gradient(120% 100% at 10% 0%, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0) 40%),
+    linear-gradient(160deg, var(--grc-red-dark) 0%, var(--grc-red-primary) 45%, var(--grc-maroon-deep) 100%);
+  color: var(--grc-white);
+}
+
+/* status dots used across admin pages */
+.grc-status-dot {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+}
+.grc-status-dot.working { background-color: var(--grc-success); }
+.grc-status-dot.unavailable { background-color: var(--grc-black); }
+.grc-status-dot.maintenance { background-color: var(--grc-maroon-deep); }
+.grc-status-dot.occupied { background-color: var(--grc-warning); }
+.grc-status-dot.available { background-color: var(--grc-success); }

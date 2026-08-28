@@ -1,0 +1,26 @@
+{
+  "schoolYear": "2025-2026",
+  "month": 4,
+  "year": 2026,
+  "examDays": [5, 6, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30],
+  "selectedDay": 15,
+  "batches": [
+    { "id": 1, "start": "07:00", "end": "09:00" },
+    { "id": 2, "start": "09:00", "end": "11:00" }
+  ],
+  "facilities": ["COMLAB1", "COMLAB2", "COMLAB3"],
+  "noOfPcs": 25,
+  "pcsByFacility": {
+    "COMLAB1": [
+      { "num": 1, "status": "working" }, { "num": 2, "status": "working" }, { "num": 3, "status": "working" },
+      { "num": 4, "status": "working" }, { "num": 5, "status": "working" }, { "num": 6, "status": "working" },
+      { "num": 7, "status": "working" }, { "num": 8, "status": "working" }, { "num": 9, "status": "working" },
+      { "num": 10, "status": "working" }, { "num": 11, "status": "working" }, { "num": 12, "status": "working" },
+      { "num": 13, "status": "working" }, { "num": 14, "status": "unavailable" }, { "num": 15, "status": "unavailable" },
+      { "num": 16, "status": "working" }, { "num": 17, "status": "working" }, { "num": 18, "status": "working" },
+      { "num": 19, "status": "working" }, { "num": 20, "status": "working" }, { "num": 21, "status": "working" },
+      { "num": 22, "status": "working" }, { "num": 23, "status": "working" }, { "num": 24, "status": "working" },
+      { "num": 25, "status": "working" }
+    ]
+  }
+}

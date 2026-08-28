@@ -1,0 +1,68 @@
+.grc-app-topbar {
+  background-color: var(--grc-red-primary);
+  color: var(--grc-white);
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.grc-app-topbar .brand { display: flex; align-items: center; gap: 0.5rem; font-weight: 700; }
+.grc-app-topbar-icon { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; }
+.grc-app-topbar button { background: none; border: none; color: var(--grc-white); font-size: 1.5rem; }
+
+.grc-step-guide { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+.grc-step { text-align: center; flex: 1 1 0; min-width: 90px; }
+.grc-step-circle {
+  width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; margin: 0 auto 0.5rem;
+  border: 2px solid var(--grc-gray-border); color: var(--grc-gray-border);
+}
+.grc-step.done .grc-step-circle,
+.grc-step.active .grc-step-circle {
+  border-color: var(--grc-red-primary); color: var(--grc-white); background-color: var(--grc-red-primary);
+}
+.grc-step-icon {
+  width: 3.5rem; height: 3.5rem; border-radius: 0.5rem;
+  display: flex; align-items: center; justify-content: center; font-size: 1.5rem;
+  margin: 0.5rem auto; background-color: var(--grc-gray-light); color: var(--grc-gray-border);
+}
+.grc-step.done .grc-step-icon, .grc-step.active .grc-step-icon {
+  background-color: var(--grc-maroon-deep); color: var(--grc-white);
+}
+.grc-step-line { flex: 1 1 0; height: 3px; background-color: var(--grc-gray-border); margin-top: 1.25rem; }
+.grc-step-line.done { background-color: var(--grc-red-primary); }
+
+.grc-calendar-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem; }
+.grc-calendar-nav button { background: none; border: none; font-size: 1.25rem; color: var(--grc-red-primary); }
+.grc-calendar-weekdays { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.4rem; margin-bottom: 0.4rem; text-align: center; font-size: 0.75rem; color: #6c757d; }
+.grc-calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.4rem; }
+.grc-calendar-day {
+  aspect-ratio: 1; display: flex; align-items: center; justify-content: center;
+  border-radius: 0.4rem; font-weight: 600; font-size: 0.85rem; color: #fff;
+  background-color: var(--grc-gray-border); border: none; cursor: default;
+}
+.grc-calendar-day.blank { visibility: hidden; }
+.grc-calendar-day.unavailable { background-color: #bdbdbd; cursor: not-allowed; }
+.grc-calendar-day.available { background-color: var(--grc-maroon-deep); cursor: pointer; }
+.grc-calendar-day.available:hover { background-color: var(--grc-red-primary); }
+.grc-calendar-day.selected { background-color: var(--grc-danger-bright); box-shadow: 0 0 0 3px var(--grc-red-dark); }
+
+.grc-upload-row { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+.grc-upload-btn { background-color: var(--grc-gray-light); border: 1px solid var(--grc-gray-border); border-radius: 0.375rem; padding: 0.4rem 1rem; font-weight: 600; cursor: pointer; }
+.grc-upload-filename { font-size: 0.85rem; color: #6c757d; }
+
+.grc-form-step { display: none; }
+.grc-form-step.active { display: block; }
+
+.grc-summary-row { display: flex; justify-content: space-between; padding: 0.4rem 0; border-bottom: 1px solid var(--grc-gray-border); font-size: 0.9rem; }
+.grc-summary-row span:first-child { color: #6c757d; }
+
+.grc-exam-topbar { background-color: var(--grc-red-primary); color: #fff; padding: 0.6rem 1rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; flex-wrap: wrap; gap: 0.5rem; }
+.grc-exam-progress { height: 6px; background-color: var(--grc-gray-border); }
+.grc-exam-progress-bar { height: 100%; background-color: var(--grc-red-primary); transition: width 0.2s ease; }
+.grc-exam-option { display: block; border: 1px solid var(--grc-gray-border); border-radius: 0.5rem; padding: 0.75rem 1rem; margin-bottom: 0.6rem; cursor: pointer; }
+.grc-exam-option:has(input:checked) { border-color: var(--grc-red-primary); background-color: #fdeaea; }
+.grc-result-banner { padding: 2rem; border-radius: 0.75rem; text-align: center; color: #fff; }
+.grc-result-banner.passed { background-color: var(--grc-success); }
+.grc-result-banner.failed { background-color: var(--grc-danger-bright); }

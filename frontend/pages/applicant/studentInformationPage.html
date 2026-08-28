@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/env-config.js"></script>
+  <link rel="icon" type="image/jpeg" href="/assets/icon/grc-icon.jpg">
+  <title>Student Information | OEEMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/css/mainStyles.css" rel="stylesheet">
+  <link href="/css/applicantPortal.css" rel="stylesheet">
+</head>
+<body class="grc-bg-light" style="min-height: 100vh;">
+  <div class="grc-app-topbar">
+    <span class="brand"><img src="/assets/icon/grc-icon.jpg" alt="" class="grc-app-topbar-icon"> Global Reciprocal Colleges</span>
+  </div>
+
+  <main class="container py-5" style="max-width: 640px;">
+    <div class="grc-form-step active" id="studentInfoStep1">
+      <h1 class="h3 grc-text-red mb-4">Student Information</h1>
+      <div class="mb-3">
+        <label class="form-label fw-semibold d-block">Sex:</label>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="sex" id="sexMale" value="Male" required>
+          <label class="form-check-label" for="sexMale">Male</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="sex" id="sexFemale" value="Female" required>
+          <label class="form-check-label" for="sexFemale">Female</label>
+        </div>
+      </div>
+      <div class="mb-3">
+        <label for="studentBirthday" class="form-label fw-semibold">Birthday:</label>
+        <input type="date" class="form-control" id="studentBirthday" required>
+      </div>
+      <div class="mb-3">
+        <label for="studentPhone" class="form-label fw-semibold">Phone Number:</label>
+        <div class="input-group">
+          <span class="input-group-text">+63</span>
+          <input type="tel" class="form-control" id="studentPhone" placeholder="Optional">
+        </div>
+      </div>
+      <div class="mb-3">
+        <label class="form-label fw-semibold">Country:</label>
+        <input type="text" class="form-control" value="Philippines" disabled>
+      </div>
+      <div class="mb-3">
+        <label for="studentRegion" class="form-label fw-semibold">Region:</label>
+        <select class="form-select" id="studentRegion" required>
+          <option value="">Select Region</option>
+          <option>NCR</option>
+          <option>Region III - Central Luzon</option>
+          <option>Region IV-A - CALABARZON</option>
+        </select>
+      </div>
+      <div class="mb-4">
+        <label for="studentCity" class="form-label fw-semibold">City / Municipality:</label>
+        <select class="form-select" id="studentCity" required>
+          <option value="">Select City</option>
+          <option>Caloocan</option>
+          <option>Quezon City</option>
+          <option>Manila</option>
+          <option>Valenzuela</option>
+        </select>
+      </div>
+      <button type="button" class="grc-btn-primary w-100" id="studentInfoNextBtn">NEXT</button>
+    </div>
+
+    <div class="grc-form-step" id="studentInfoStep2">
+      <h1 class="h3 grc-text-red mb-4">Address & Guardian Information</h1>
+      <div class="mb-3">
+        <label for="studentBarangay" class="form-label fw-semibold">Barangay:</label>
+        <select class="form-select" id="studentBarangay" required>
+          <option value="">Select Barangay</option>
+          <option>Brgy 81</option>
+          <option>Brgy 82</option>
+          <option>Brgy 83</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label for="studentStreetAddress" class="form-label fw-semibold">Street Address:</label>
+        <input type="text" class="form-control" id="studentStreetAddress" required>
+      </div>
+      <div class="mb-3">
+        <label for="guardianName" class="form-label fw-semibold">Guardian's Name:</label>
+        <input type="text" class="form-control" id="guardianName" required>
+      </div>
+      <div class="mb-3">
+        <label for="guardianPhone" class="form-label fw-semibold">Guardian's Phone Number:</label>
+        <div class="input-group">
+          <span class="input-group-text">+63</span>
+          <input type="tel" class="form-control" id="guardianPhone" required>
+        </div>
+      </div>
+      <div class="form-check mb-4">
+        <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+        <label class="form-check-label small" for="agreeTerms">I agree to <a href="#">Terms &amp; Conditions</a></label>
+      </div>
+      <button type="button" class="grc-btn-primary w-100" id="studentInfoSubmitBtn">Go to Student Dashboard</button>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/includeHtml.js"></script>
+  <script type="module" src="/js/studentInformation.js"></script>
+</body>
+</html>

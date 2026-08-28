@@ -1,0 +1,9 @@
+{
+  "roomsStatus": { "maintenance": 15.8, "available": 26.3, "inUse": 57.9 },
+  "resultsByCategory": { "labels": ["Math", "Reading", "Abstract", "Reasoning"], "values": [20, 30, 25, 48] },
+  "examinersTrend": {
+    "labels": ["April 7", "April 14", "April 21", "April 27"],
+    "passed": [15, 25, 40, 68],
+    "failed": [5, 12, 22, 35]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "studentResultsStorage": { "capacityTB": 100, "usedGB": 25600, "availableGB": 76800, "usedPct": 25, "availablePct": 75 },
+  "accountsStorage": { "capacityTB": 100, "usedGB": 25600, "availableGB": 76800, "createdPct": 25, "availablePct": 75 },
+  "oeesUsers": { "onlinePct": 75, "offlinePct": 25 },
+  "admissionUsers": { "onlinePct": 75, "offlinePct": 25 },
+  "device": { "name": "PC-ADMISSION-01", "ip": "192.1**.***.*** (static)", "status": "Connected to Internet" },
+  "user": { "name": "Juan Antonio Delacruz", "status": "Active", "loggedInAgo": "1 hour ago", "accountId": "123456", "contact": "+63912-345-6789", "email": "juandelacruz@gmail.com", "role": "Coordinator" }
+}

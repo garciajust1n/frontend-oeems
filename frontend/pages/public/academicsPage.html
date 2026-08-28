@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/env-config.js"></script>
+  <link rel="icon" type="image/jpeg" href="/assets/icon/grc-icon.jpg">
+  <title>Academics | Global Reciprocal Colleges</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/css/mainStyles.css" rel="stylesheet">
+  <link href="/css/publicSite.css" rel="stylesheet">
+</head>
+<body>
+  <div data-include="/components/navigationBar.html"></div>
+  <div data-include="/components/loginModal.html"></div>
+  <div data-include="/components/signupModal.html"></div>
+  <div data-include="/components/otpModal.html"></div>
+  <div data-include="/components/accountSetupModal.html"></div>
+
+  <header class="grc-page-header"><h1>Academics</h1></header>
+
+  <main class="container py-5">
+    <p class="text-muted mb-4" style="max-width: 720px;">Global Reciprocal Colleges offers industry-aligned undergraduate programs designed around values-based, quality education.</p>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="grc-card h-100">
+          <i class="bi bi-laptop grc-text-red fs-3"></i>
+          <h2 class="h5 mt-2">BS Information Technology</h2>
+          <p class="small text-muted mb-0">Software development, networking, and systems administration.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="grc-card h-100">
+          <i class="bi bi-briefcase grc-text-red fs-3"></i>
+          <h2 class="h5 mt-2">BS Business Administration</h2>
+          <p class="small text-muted mb-0">Marketing, financial management, and human resource development tracks.</p>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="grc-card h-100">
+          <i class="bi bi-mortarboard grc-text-red fs-3"></i>
+          <h2 class="h5 mt-2">BS Education</h2>
+          <p class="small text-muted mb-0">Elementary and secondary education majors with licensure preparation.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div data-include="/components/siteFooter.html"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/includeHtml.js"></script>
+  <script src="/js/navigationBar.js"></script>
+  <script type="module" src="/js/loginModal.js"></script>
+  <script type="module" src="/js/signupFlow.js"></script>
+  <script type="module" src="/js/otpVerification.js"></script>
+</body>
+</html>

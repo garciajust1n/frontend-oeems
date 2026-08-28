@@ -1,0 +1,36 @@
+<div class="modal fade" id="accountSetupModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 rounded-4 p-2">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body px-4 pb-4">
+        <h2 class="text-center fw-bold grc-text-red mb-4">SET-UP YOUR ACCOUNT</h2>
+        <form id="accountSetupForm" novalidate>
+          <div class="mb-3">
+            <label for="accountLastName" class="form-label fw-semibold">Last Name:</label>
+            <input type="text" class="form-control" id="accountLastName" placeholder="e.g Delacruz" required>
+          </div>
+          <div class="mb-3">
+            <label for="accountGivenName" class="form-label fw-semibold">Given Name:</label>
+            <input type="text" class="form-control" id="accountGivenName" placeholder="e.g Juan" required>
+          </div>
+          <div class="mb-3">
+            <label for="accountMiddleName" class="form-label fw-semibold">Middle Name:</label>
+            <input type="text" class="form-control" id="accountMiddleName" placeholder="Optional">
+          </div>
+          <div class="mb-3">
+            <label for="accountPassword" class="form-label fw-semibold">Create Password:</label>
+            <input type="password" class="form-control" id="accountPassword" required>
+          </div>
+          <div class="mb-4">
+            <label for="accountConfirmPassword" class="form-label fw-semibold">Confirm Password:</label>
+            <input type="password" class="form-control" id="accountConfirmPassword" required>
+          </div>
+          <p class="text-danger small mb-3" id="accountSetupError" style="display:none;"></p>
+          <button type="submit" class="grc-btn-primary w-100" id="accountSetupSubmitBtn">NEXT</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

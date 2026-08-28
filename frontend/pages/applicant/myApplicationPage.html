@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/env-config.js"></script>
+  <link rel="icon" type="image/jpeg" href="/assets/icon/grc-icon.jpg">
+  <title>My Application | OEEMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/css/mainStyles.css" rel="stylesheet">
+  <link href="/css/applicantPortal.css" rel="stylesheet">
+</head>
+<body class="grc-bg-light" style="min-height: 100vh;">
+  <div class="grc-app-topbar">
+    <span class="brand"><img src="/assets/icon/grc-icon.jpg" alt="" class="grc-app-topbar-icon"> Global Reciprocal Colleges</span>
+    <button type="button" data-bs-toggle="offcanvas" data-bs-target="#applicantSidebar" aria-label="Open menu">
+      <i class="bi bi-person-circle"></i>
+    </button>
+  </div>
+  <div data-include="/components/applicantSidebar.html"></div>
+
+  <main class="container py-5">
+    <h1 class="h3 grc-text-red mb-4">My Application</h1>
+
+    <div class="grc-card mb-4">
+      <div class="row">
+        <div class="col-12 col-md-8">
+          <h2 class="h6 text-uppercase grc-text-red">Application Map Guide</h2>
+        </div>
+        <div class="col-12 col-md-4 text-md-end small text-muted">
+          <div>Applicant: Delacruz, Juan</div>
+          <div>Applicant ID: 012345</div>
+          <div>Date: April 1, 2026</div>
+        </div>
+      </div>
+
+      <div class="grc-step-guide mt-4">
+        <div class="grc-step" id="mapStep1">
+          <div class="grc-step-circle">1</div>
+          <div class="grc-step-icon"><i class="bi bi-calendar2-check"></i></div>
+          <div class="fw-semibold small">Schedule Me</div>
+          <p class="small text-muted">Look for available days & batch and apply</p>
+        </div>
+        <div class="grc-step-line" id="mapLine12"></div>
+        <div class="grc-step" id="mapStep2">
+          <div class="grc-step-circle">2</div>
+          <div class="grc-step-icon"><i class="bi bi-file-earmark-arrow-up"></i></div>
+          <div class="fw-semibold small">Upload Documents</div>
+          <p class="small text-muted">Upload the required documents for Admission review</p>
+        </div>
+      </div>
+      <div class="grc-step-guide mt-4">
+        <div class="grc-step" id="mapStep3">
+          <div class="grc-step-circle">3</div>
+          <div class="grc-step-icon"><i class="bi bi-file-earmark-check"></i></div>
+          <div class="fw-semibold small">Application Confirmation</div>
+          <p class="small text-muted">Approval of application from Admission</p>
+        </div>
+        <div class="grc-step-line" id="mapLine34"></div>
+        <div class="grc-step" id="mapStep4">
+          <div class="grc-step-circle">4</div>
+          <div class="grc-step-icon"><i class="bi bi-download"></i></div>
+          <div class="fw-semibold small">Download SOApp</div>
+          <p class="small text-muted">Download your Statement of Application document</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex gap-2 flex-wrap">
+      <a href="/pages/applicant/scheduleMePage.html" class="grc-btn-primary">Schedule Me</a>
+      <a href="/pages/applicant/uploadDocumentsPage.html" class="grc-btn-outline">Upload Documents</a>
+      <a href="/pages/applicant/applicationSummaryPage.html" class="grc-btn-secondary">Application Summary</a>
+      <a href="/pages/applicant/takeExamPage.html" class="grc-btn-primary">Take Exam</a>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/includeHtml.js"></script>
+  <script type="module" src="/js/applicantSidebar.js"></script>
+  <script src="/js/myApplication.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[
+  { "id": "012345", "name": "Juan Delacaruz", "rawScore": 53, "outOf": 90, "programRecommendation": "BSBA", "logicReasoning": 10, "math": 40, "result": "PASSED", "notifyStatus": null },
+  { "id": "012346", "name": "Maria D. Bee", "rawScore": 61, "outOf": 90, "programRecommendation": "BSBA", "logicReasoning": 21, "math": 40, "result": "PASSED", "notifyStatus": null },
+  { "id": "012347", "name": "Mike S. Quel", "rawScore": 71, "outOf": 90, "programRecommendation": "BSBA", "logicReasoning": 1, "math": 70, "result": "PASSED", "notifyStatus": null },
+  { "id": "012348", "name": "Pike Thon", "rawScore": 84, "outOf": 90, "programRecommendation": "BSBA", "logicReasoning": 34, "math": 50, "result": "PASSED", "notifyStatus": null },
+  { "id": "012349", "name": "Jhava S. Crip", "rawScore": 89, "outOf": 90, "programRecommendation": "BSIT", "logicReasoning": 69, "math": 20, "result": "PASSED", "notifyStatus": null },
+  { "id": "012350", "name": "Jose Reyes", "rawScore": 58, "outOf": 90, "programRecommendation": "BSBA", "logicReasoning": 8, "math": 50, "result": "PASSED", "notifyStatus": null },
+  { "id": "012351", "name": "Ana Santa", "rawScore": 80, "outOf": 90, "programRecommendation": "BSBA", "logicReasoning": 30, "math": 50, "result": "PASSED", "notifyStatus": null },
+  { "id": "012352", "name": "Mario B. Karton", "rawScore": 50, "outOf": 90, "programRecommendation": "BSBA", "logicReasoning": 0, "math": 50, "result": "PASSED", "notifyStatus": null },
+  { "id": "012353", "name": "Ezekiel Query", "rawScore": 12, "outOf": 90, "programRecommendation": "--", "logicReasoning": 0, "math": 12, "result": "FAILED", "notifyStatus": null },
+  { "id": "012354", "name": "JayJay Berners", "rawScore": 90, "outOf": 90, "programRecommendation": "BSIT", "logicReasoning": 40, "math": 50, "result": "PASSED", "notifyStatus": null }
+]

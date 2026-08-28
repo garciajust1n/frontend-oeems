@@ -1,0 +1,38 @@
+<div class="modal fade" id="otpModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 rounded-4 p-2">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body px-4 pb-4">
+
+        <div id="otpVerifyStep">
+          <h2 class="text-center fw-bold grc-text-red mb-1">OTP Verification</h2>
+          <p class="text-center small fw-semibold mb-3">OTP Code Verification</p>
+          <p class="text-center small text-muted mb-4">We have sent an OTP code to your email <strong id="otpEmailDisplay"></strong>. Enter the OTP code below to verify.</p>
+          <div class="d-flex justify-content-center gap-2 mb-3" id="otpDigitGroup">
+            <input type="text" inputmode="numeric" maxlength="1" class="form-control text-center fs-4 otp-digit" style="width:3rem;">
+            <input type="text" inputmode="numeric" maxlength="1" class="form-control text-center fs-4 otp-digit" style="width:3rem;">
+            <input type="text" inputmode="numeric" maxlength="1" class="form-control text-center fs-4 otp-digit" style="width:3rem;">
+            <input type="text" inputmode="numeric" maxlength="1" class="form-control text-center fs-4 otp-digit" style="width:3rem;">
+            <input type="text" inputmode="numeric" maxlength="1" class="form-control text-center fs-4 otp-digit" style="width:3rem;">
+            <input type="text" inputmode="numeric" maxlength="1" class="form-control text-center fs-4 otp-digit" style="width:3rem;">
+          </div>
+          <p class="text-danger small text-center mb-2" id="otpError" style="display:none;"></p>
+          <p class="text-center small mb-1">Not received yet? <a href="#" id="resendOtpLink">Resend the Code</a></p>
+          <p class="text-center small text-muted mb-4">Attempts resets after 12 hours</p>
+          <button type="button" class="grc-btn-primary w-100" id="otpVerifyBtn">VERIFY</button>
+        </div>
+
+        <div id="otpSuccessStep" class="text-center d-none">
+          <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
+          <h2 class="fw-bold grc-text-red mt-3">CONGRATULATIONS!</h2>
+          <p class="fw-semibold">Account has been verified!</p>
+          <p class="text-muted small">You can now set up your account and proceed to your Student Dashboard.</p>
+          <button type="button" class="grc-btn-primary w-100 mt-2" id="proceedToAccountSetupBtn">Set-up my account</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>

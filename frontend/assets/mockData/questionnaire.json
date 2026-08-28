@@ -1,0 +1,45 @@
+{
+  "categories": [
+    {
+      "key": "logicalReasoning", "label": "Logical reasoning",
+      "summary": { "items": 20, "totalPoints": 14, "withPicture": 3 },
+      "questions": [
+        { "id": "Q001LR", "text": "Which figure completes the series?", "hasImage": true, "type": "multiple-choice", "options": ["A", "B", "C", "D"], "correctIndex": 2 },
+        { "id": "Q002LR", "text": "Untitled Question", "hasImage": false, "type": "multiple-choice", "options": ["Option 1"], "correctIndex": null },
+        { "id": "Q003LR", "text": "Untitled Question", "hasImage": false, "type": "multiple-choice", "options": ["Option 1"], "correctIndex": null }
+      ]
+    },
+    {
+      "key": "abstract", "label": "Abstract",
+      "summary": { "items": 15, "totalPoints": 10, "withPicture": 6 },
+      "questions": [
+        { "id": "Q001AB", "text": "Which shape logically continues the pattern: Circle, Square, Circle, Square, ?", "hasImage": false, "type": "multiple-choice", "options": ["Circle", "Triangle", "Square", "Pentagon"], "correctIndex": 0 },
+        { "id": "Q002AB", "text": "If all Bloops are Razzles and all Razzles are Lazzles, are all Bloops definitely Lazzles?", "hasImage": false, "type": "multiple-choice", "options": ["Yes", "No", "Cannot be determined", "Only sometimes"], "correctIndex": 0 }
+      ]
+    },
+    {
+      "key": "filipino", "label": "Filipino",
+      "summary": { "items": 25, "totalPoints": 21, "withPicture": 0 },
+      "questions": [
+        { "id": "Q001FIL", "text": "Ano ang kasingkahulugan ng salitang 'masipag'?", "hasImage": false, "type": "multiple-choice", "options": ["Tamad", "Masigasig", "Mabagal", "Makupad"], "correctIndex": 1 },
+        { "id": "Q002FIL", "text": "Piliin ang tamang bantas: 'Kumain ka na ba___'", "hasImage": false, "type": "multiple-choice", "options": [".", "!", "?", ","], "correctIndex": 2 }
+      ]
+    },
+    {
+      "key": "english", "label": "English",
+      "summary": { "items": 30, "totalPoints": 23, "withPicture": 0 },
+      "questions": [
+        { "id": "Q001ENG", "text": "Choose the correct synonym for 'diligent'.", "hasImage": false, "type": "multiple-choice", "options": ["Lazy", "Hardworking", "Careless", "Slow"], "correctIndex": 1 },
+        { "id": "Q002ENG", "text": "Identify the grammatically correct sentence.", "hasImage": false, "type": "multiple-choice", "options": ["She go to school everyday.", "She goes to school every day.", "She going to school every day.", "She gone to school every day."], "correctIndex": 1 }
+      ]
+    },
+    {
+      "key": "math", "label": "Math",
+      "summary": { "items": 30, "totalPoints": 24, "withPicture": 0 },
+      "questions": [
+        { "id": "Q001MATH", "text": "What is 15% of 200?", "hasImage": false, "type": "multiple-choice", "options": ["20", "25", "30", "35"], "correctIndex": 2 },
+        { "id": "Q002MATH", "text": "Solve for x: 2x + 5 = 15", "hasImage": false, "type": "multiple-choice", "options": ["5", "10", "4", "6"], "correctIndex": 0 }
+      ]
+    }
+  ]
+}

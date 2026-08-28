@@ -1,0 +1,15 @@
+{
+  "totalFacility": 4,
+  "activeExaminees": 38,
+  "overallPcStatus": { "COMLAB1": 9, "COMLAB2": 15, "COMLAB3": 5, "COMLAB4": 3 },
+  "comlabs": [
+    { "name": "COMLAB1", "facilitators": ["Juan Delacruz", "Jay Clark"], "occupation": "occupied", "floor": 2,
+      "pcs": ["unavailable","unavailable","unavailable","working","working","working","unavailable","working","working","working","working","working","working","working"] },
+    { "name": "COMLAB2", "facilitators": ["Maria Dela Cruz"], "occupation": "available", "floor": 2,
+      "pcs": ["working","working","working","working","working","working","working","working","working","working","working","working","working","working"] },
+    { "name": "COMLAB3", "facilitators": ["Jose Reyes"], "occupation": "occupied", "floor": 2,
+      "pcs": ["unavailable","unavailable","working","unavailable","unavailable","working","unavailable","unavailable","working","working","unavailable","unavailable","working","working"] },
+    { "name": "COMLAB4", "facilitators": ["Mario Conception"], "occupation": "available", "floor": 4,
+      "pcs": ["working","working","working","unavailable","working","working","working","working","working","working","working","working","working","working"] }
+  ]
+}

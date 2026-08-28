@@ -1,0 +1,32 @@
+<div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content grc-hero-gradient border-0 rounded-4 p-2">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body px-4 pb-4">
+        <h2 class="text-center fw-bold mb-4">LOG-IN</h2>
+        <form id="loginForm" novalidate>
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label fw-semibold">Student Name:</label>
+            <input type="email" class="form-control" id="loginEmail" placeholder="e.g juandelacruz@gmail.com" required>
+          </div>
+          <div class="mb-2">
+            <label for="loginPassword" class="form-label fw-semibold">Password:</label>
+            <input type="password" class="form-control" id="loginPassword" placeholder="password you created" required>
+          </div>
+          <div class="mb-3 text-end">
+            <a href="#" class="link-light small">Forgot password?</a>
+          </div>
+          <p class="text-danger-emphasis small mb-3" id="loginError" style="color:#ffb3b3 !important; display:none;"></p>
+          <button type="submit" class="btn btn-light fw-bold w-100 mb-3" id="loginSubmitBtn">Log-in</button>
+          <p class="text-center small mb-3">or</p>
+          <button type="button" class="btn btn-outline-light w-100 mb-3" id="googleLoginBtn">
+            <i class="bi bi-google me-2"></i>Continue with Google
+          </button>
+          <p class="text-center small mb-0">Don't have an account? <a href="#" id="showSignupLink" class="link-light fw-bold">Sign up</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
